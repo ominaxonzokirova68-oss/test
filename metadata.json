@@ -1,0 +1,5 @@
+{
+  "name": "Teacher Test Bot",
+  "description": "An online service for teachers to create, share, and analyze tests. Generate tests, share them with students via a link, and view detailed results.",
+  "requestFramePermissions": []
+}
